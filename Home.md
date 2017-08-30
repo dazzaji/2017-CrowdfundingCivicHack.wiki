@@ -12,7 +12,11 @@ A short overview with links to more information about key legal requirements and
 
 ### Key Technology Priorities and Challenges
 
-A short overview with links to more information about high priority technical priorities to achieve and technical challenges to solve in context of the goals for this hackathon is under development 
+A short overview with links to more information about high priority technical priorities to achieve and technical challenges to solve in context of the goals for this hackathon is under development.
+
+> Draft content: Projects will compete based upon success at achieving technology priorities and/or solving technology challenges identified in advance of the event by Hackathon organizers as most relevant and highest priority for purposes of generating practically and legally suitable open source solutions capable to enable crowdfunding under local and federal law. Criteria for evaluating whether or how well a project succeeds at meeting the identified technology priorities or challenges will be based on defined, measurable and verifiable data and objectively observable activity or results. 
+
+> Draft content: Technology solutions may consist of any software code, scripts and other assets necessary to install, run, configure, deploy, operate, log, monitor, test, simulate, integrate, replicate store or archive any software components such as applications, services and data.   
 
 ## Criteria for Evaluating Submitted Projects
 
