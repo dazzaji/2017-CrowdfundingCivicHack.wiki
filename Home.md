@@ -104,3 +104,52 @@ How about a prize or award for "Best Records/Data Management Solution" specifica
 ### Data-Driven Applied Analytics 
 
 How about a prize or award for "Best Data Science and Applied Analytics Solution" specifically for a team that provides a project that not only achieves the basic business, legal and technical objectives for hacking together a credible crowdfunding solution under state law, but do so in a way that generates, collects, stores and transports the right sorts of data to form a statistically valid and descriptively accurate model of the crowdfunding entity or it's environment (ie the business/legal/technical/cultural/etc environment in which social physics rule and real-time data-driven models represent the guts of future high-speed, adaptive organizations).  Given there is a little relevant data today from which to work, an applied analytics type award would probably need to go to a team that intelligently postulated effectively anticipated the right sorts of lifecycle events, parties/roles, transactions/events, systems/components, etc to focus on for showing which data needs to be collected and what insights could be derived such as recognizing the pattern of subtle but strategic trends or important signaling behaviors or identifying sudden tactically crucial events or other real-time sensors for material opportunities and threats or for predictive modeling and forecasting the future.
+
+------------------------
+
+
+## Describing Key Roles and Relationships in Engineerable Manner
+
+For purposes of describing code that coders can achievably develop and that judges can objectively evaluate, some description of the roles, relationships, key transactions or other actions and the flow of data, sequences of events and other basic functional definitions will be needed.   
+
+### Example Rules Defining Role-Based Constraints on Relationships 
+
+The following is a potential structure and approach for outlining key business, legal and technical requirements and constraints applicable to the functional definitions, expected scope of actions and known interactions between "roles" in accordance with example applicable legal rules.  
+
+  - An issuer may not utilize a Funding Portal or broker-dealer when issuing a Local Public Offering. 
+  - Therefore, the tools used by the issuer of a Local Public Offering must be offered by a company that is not a Funding Portal or broker-dealer in order to be compliant with our rules and laws. 
+  - Further, the provider of such tools must be careful so as not to act as an unregistered Funding Portal or broker-dealer or unlicensed attorney. 
+  - Exceeding the permissible scope or causing an issuer to be out of compliance with our rules could cost the issuer the exemption and could subject you, your business, and the issuer to regulatory action.
+
+The above logical rules provide requirements and restrictions that can be definitively stated as technical requirements in a way that can can enable a compliant system to be built, tested and verified to some degree of certainty and under some postulated set of assumption. 
+
+#### Role: Issuer
+
+* Brief description and and summary of the key rules applicable to this role
+* Key functions, actions, events and expectations applicable to this role
+* Key relationships and corresponding rights & responsibilities applicable to this role
+
+#### Role: Funding Portal Provider
+
+* Brief description and and summary of the key rules applicable to this role
+* Key functions, actions, events and expectations applicable to this role
+* Key relationships and corresponding rights & responsibilities applicable to this role
+
+#### Role: Investor
+
+* Brief description and and summary of the key rules applicable to this role
+* Key functions, actions, events and expectations applicable to this role
+* Key relationships and corresponding rights & responsibilities applicable to this role
+
+#### Role: Regulator
+
+* Brief description and and summary of the key rules applicable to this role
+* Key functions, actions, events and expectations applicable to this role
+* Key relationships and corresponding rights & responsibilities applicable to this role
+
+#### Role: Other?  Broker-Dealer?  Attorney?  Escrow Agent?  Other? 
+
+### NOTE: The Above is Just Sample/Example Form and Structure Not Law and Regulation
+
+The above statements are just example formulations of potential ways content - once it is confirmed as accurate - could be presented to developers in an open forum as "buildable design specification" however these statements are not legal advice and are probably not especially legally accurate.  
+
